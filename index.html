@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#14263D">
+<meta name="description" content="QYNTARA: herramienta ligera para consultar hardware y monitorizar recursos del sistema.">
+<title>QYNTARA — Developed by Wolvyx</title>
+<link rel="icon" href="assets/QYNTARA.png">
+<style>
+:root{--bg:#14263D;--panel:#203B59;--cyan:#42C8FF;--white:#fff;--muted:#B7C9DA}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(circle at 75% 5%,#1b4261,transparent 32%),var(--bg);color:var(--white);font-family:Segoe UI,Arial,sans-serif;line-height:1.6}
+.wrap{width:min(1080px,calc(100% - 36px));margin:auto}header{position:sticky;top:0;background:#14263Ded;border-bottom:1px solid #ffffff20;backdrop-filter:blur(12px);z-index:2}
+nav{height:70px;display:flex;align-items:center;justify-content:space-between}.brand{display:flex;align-items:center;gap:10px;color:var(--cyan);font-weight:800;letter-spacing:2px}.brand img{width:42px;height:42px;object-fit:contain}
+.links{display:flex;gap:22px;color:var(--muted);font-size:14px}.links a:hover{color:var(--cyan)}a{color:inherit;text-decoration:none}
+.hero{padding:85px 0 70px;display:grid;grid-template-columns:1.1fr .9fr;gap:38px;align-items:center}.eyebrow{color:var(--cyan);font-size:12px;font-weight:800;letter-spacing:2px;text-transform:uppercase}
+h1{font-size:clamp(42px,6vw,72px);line-height:1.04;letter-spacing:-2px;margin:15px 0}h1 span{color:var(--cyan)}h2{font-size:clamp(28px,4vw,40px);line-height:1.15;margin:10px 0}
+.lead{font-size:18px;color:var(--muted);max-width:590px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:27px}
+.btn{display:inline-block;padding:12px 19px;border:1px solid var(--cyan);border-radius:9px;font-weight:750;color:var(--cyan)}.btn.primary{background:var(--cyan);color:#092035}
+.hero-logo{min-height:300px;display:grid;place-items:center;background:linear-gradient(145deg,#42c8ff18,#203b5966);border:1px solid #ffffff20;border-radius:22px}.hero-logo img{width:min(90%,390px);height:auto}
+section{padding:60px 0}.intro{max-width:680px;margin-bottom:27px}.intro p,.card p,.muted{color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.card{padding:23px;background:linear-gradient(145deg,var(--panel),#182f49);border:1px solid #ffffff20;border-radius:14px}.symbol{color:var(--cyan);font-weight:900;font-size:22px}.card h3{margin:8px 0 4px}.card p{margin:0;font-size:14px}
+.roadmap{display:grid;grid-template-columns:1fr 1fr;gap:16px}.tag{display:inline-block;color:var(--cyan);border:1px solid #42c8ff66;border-radius:30px;padding:4px 10px;font-size:11px;font-weight:800;letter-spacing:1px}
+.release{display:flex;justify-content:space-between;align-items:center;gap:20px;padding:28px;border:1px solid #42c8ff66;border-radius:17px;background:linear-gradient(110deg,#42c8ff18,#203b59aa)}
+footer{border-top:1px solid #ffffff20;padding:25px 0;color:var(--muted);font-size:13px}.foot{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}.signature{color:var(--cyan);font-weight:800;letter-spacing:1px}
+@media(max-width:740px){.hero{grid-template-columns:1fr;padding-top:55px}.grid{grid-template-columns:1fr}.roadmap{grid-template-columns:1fr}.release{align-items:flex-start;flex-direction:column}.links{gap:12px;font-size:12px}}
+</style></head>
+<body>
+<header><nav class="wrap"><a class="brand" href="#"><img src="assets/QYNTARA.png" alt="QYNTARA"><span>QYNTARA</span></a><div class="links"><a href="#funciones">Funciones</a><a href="#versiones">Versiones</a><a href="#descarga">Descarga</a></div></nav></header>
+<main>
+<div class="wrap hero"><div><div class="eyebrow">Software ligero · Windows</div><h1>Conoce tu equipo.<br><span>Comprende tus recursos.</span></h1><p class="lead">QYNTARA es una herramienta ligera para consultar información del hardware y monitorizar el uso de los recursos de tu sistema.</p><div class="actions"><a class="btn primary" href="#descarga">Explorar BETA 0.1</a><a class="btn" href="#funciones">Conocer funciones</a></div></div><div class="hero-logo"><img src="assets/QYNTARA.png" alt="Logotipo de QYNTARA"></div></div>
+<section id="funciones"><div class="wrap"><div class="intro"><div class="eyebrow">BETA 0.1 · Primera versión</div><h2>Lo esencial de tu sistema, en un solo lugar.</h2><p>La primera versión se centra en mostrar información del equipo y consultar el uso de sus recursos principales.</p></div><div class="grid">
+<article class="card"><div class="symbol">CPU</div><h3>Monitor de procesador</h3><p>Consulta el uso actual del procesador.</p></article>
+<article class="card"><div class="symbol">RAM</div><h3>Memoria del sistema</h3><p>Visualiza el uso de memoria RAM y sus datos detectados.</p></article>
+<article class="card"><div class="symbol">HDD / SSD</div><h3>Almacenamiento</h3><p>Consulta información de la unidad y su actividad disponible.</p></article>
+<article class="card"><div class="symbol">01</div><h3>Detección de hardware</h3><p>Identifica los componentes principales del equipo.</p></article>
+<article class="card"><div class="symbol">LIVE</div><h3>Datos actualizados</h3><p>Observa cómo cambia el uso de los recursos mientras QYNTARA está abierto.</p></article>
+<article class="card"><div class="symbol">LIGHT</div><h3>Enfoque ligero</h3><p>Una interfaz sencilla centrada en la monitorización del sistema.</p></article>
+</div></div></section>
+<section id="versiones"><div class="wrap"><div class="intro"><div class="eyebrow">Desarrollo</div><h2>Esto apenas comienza.</h2><p>Las funciones futuras son objetivos de desarrollo; todavía no están disponibles en esta versión.</p></div><div class="roadmap">
+<article class="card"><span class="tag">VERSIÓN ACTUAL</span><h3>QYNTARA BETA 0.1</h3><p>Monitorización básica de CPU, RAM y almacenamiento, además de detección de componentes principales.</p></article>
+<article class="card"><span class="tag">EN PLANIFICACIÓN</span><h3>QYNTARA 1.0</h3><p>Objetivos: monitorización de temperaturas, visualización de procesos activos, más información del hardware y herramientas adicionales.</p></article>
+</div></div></section>
+<section id="descarga"><div class="wrap"><div class="release"><div><span class="tag">BETA 0.1 · WINDOWS</span><h2>Prueba QYNTARA.</h2><p class="muted">El enlace de descarga se añadirá cuando el instalador esté publicado en GitHub Releases.</p></div><a class="btn" href="https://github.com/" target="_blank" rel="noopener">GitHub</a></div><p class="muted" style="font-size:13px;margin-top:14px">Esta es una versión BETA. Puede contener errores y sus funciones son limitadas mientras continúa el desarrollo.</p></div></section>
+</main><footer><div class="wrap foot"><span>© 2026 QYNTARA. Proyecto en desarrollo.</span><span class="signature">DEVELOPED BY WOLVYX</span></div></footer>
+</body></html>
